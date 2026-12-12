@@ -1,0 +1,9 @@
+# quietly-crypt — runtime deps
+# python 3.10+ recommended (uses Path.unlink(missing_ok=), match on extras in stdlib)
+#
+# tkinter is part of the standard library but is NOT installed by default on
+# some Linux distros — on Debian/Ubuntu: sudo apt install python3-tk
+
+customtkinter>=5.2.0,<6.0
+cryptography>=42.0.0,<46.0
+Pillow>=10.0.0,<12.0
